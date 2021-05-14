@@ -1,5 +1,5 @@
 [submodule "kernel/common"]
-	branch = android-trusty-5.4
+	branch = android12-trusty-5.10
 	path = external/linux
 	url = ../../kernel/common
 [submodule "platform/external/boringssl"]
