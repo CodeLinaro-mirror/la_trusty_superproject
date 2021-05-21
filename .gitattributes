@@ -9,6 +9,7 @@
 /external/libcxxabi trusty
 /external/nanopb-c trusty
 /external/protobuf trusty
+/external/scudo trusty
 /hardware/libhardware trusty
 /prebuilts/build-tools trusty
 /prebuilts/clang/host/linux-x86 trusty

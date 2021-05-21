@@ -40,6 +40,10 @@
 	branch = master
 	path = external/protobuf
 	url = ../../platform/external/protobuf
+[submodule "platform/external/scudo"]
+	branch = master
+	path = external/scudo
+	url = ../../platform/external/scudo
 [submodule "platform/hardware/libhardware"]
 	branch = master
 	path = hardware/libhardware
