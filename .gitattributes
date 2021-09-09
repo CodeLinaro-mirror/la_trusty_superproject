@@ -8,6 +8,7 @@
 /external/libcxx trusty
 /external/libcxxabi trusty
 /external/nanopb-c trusty
+/external/open-dice trusty
 /external/protobuf trusty
 /external/scudo trusty
 /hardware/libhardware trusty
@@ -19,6 +20,7 @@
 /prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9 trusty
 /prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9 trusty
 /prebuilts/libprotobuf trusty
+/prebuilts/rust trusty
 /system/gatekeeper trusty
 /system/iot/attestation trusty
 /system/keymaster trusty
