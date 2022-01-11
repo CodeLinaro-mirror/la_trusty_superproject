@@ -10,6 +10,8 @@
 /external/nanopb-c trusty
 /external/open-dice trusty
 /external/protobuf trusty
+/external/rust/crates/cfg-if trusty
+/external/rust/crates/log trusty
 /external/scudo trusty
 /hardware/libhardware trusty
 /prebuilts/build-tools trusty

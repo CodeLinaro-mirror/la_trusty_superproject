@@ -44,6 +44,12 @@
 	branch = master
 	path = external/protobuf
 	url = ../../platform/external/protobuf
+[submodule "platform/external/rust/crates/cfg-if"]
+	path = external/rust/crates/cfg-if
+	url = ../../platform/external/rust/crates/cfg-if
+[submodule "platform/external/rust/crates/log"]
+	path = external/rust/crates/log
+	url = ../../platform/external/rust/crates/log
 [submodule "platform/external/scudo"]
 	branch = master
 	path = external/scudo
