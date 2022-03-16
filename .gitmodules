@@ -126,6 +126,10 @@
 	branch = master
 	path = trusty/user/app/keymaster
 	url = ../app/keymaster
+[submodule "trusty/app/keymint"]
+	branch = master
+	path = trusty/user/app/keymint
+	url = ../app/keymint
 [submodule "trusty/app/sample"]
 	branch = master
 	path = trusty/user/app/sample

@@ -31,6 +31,7 @@
 /trusty/user/app/confirmationui trusty
 /trusty/user/app/gatekeeper trusty
 /trusty/user/app/keymaster trusty
+/trusty/user/app/keymint trusty
 /trusty/user/app/sample trusty
 /trusty/user/app/storage trusty
 /trusty/device/arm/generic-arm64 trusty
