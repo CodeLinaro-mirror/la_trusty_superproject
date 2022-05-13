@@ -50,6 +50,18 @@
 [submodule "platform/external/rust/crates/log"]
 	path = external/rust/crates/log
 	url = ../../platform/external/rust/crates/log
+[submodule "platform/external/rust/crates/proc-macro2"]
+	path = external/rust/crates/proc-macro2
+	url = ../../platform/external/rust/crates/proc-macro2
+[submodule "platform/external/rust/crates/quote"]
+	path = external/rust/crates/quote
+	url = ../../platform/external/rust/crates/quote
+[submodule "platform/external/rust/crates/syn"]
+	path = external/rust/crates/syn
+	url = ../../platform/external/rust/crates/syn
+[submodule "platform/external/rust/crates/unicode-xid"]
+	path = external/rust/crates/unicode-xid
+	url = ../../platform/external/rust/crates/unicode-xid
 [submodule "platform/external/scudo"]
 	branch = master
 	path = external/scudo

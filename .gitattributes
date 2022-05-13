@@ -12,6 +12,10 @@
 /external/protobuf trusty
 /external/rust/crates/cfg-if trusty
 /external/rust/crates/log trusty
+/external/rust/crates/proc-macro2 trusty
+/external/rust/crates/quote trusty
+/external/rust/crates/syn trusty
+/external/rust/crates/unicode-xid trusty
 /external/scudo trusty
 /hardware/libhardware trusty
 /prebuilts/build-tools trusty
