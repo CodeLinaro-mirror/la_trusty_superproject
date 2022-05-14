@@ -13,6 +13,10 @@
 	branch = master
 	path = external/dtc
 	url = ../../platform/external/dtc
+[submodule "platform/external/fmtlib"]
+	branch = master
+	path = external/fmtlib
+	url = ../../platform/external/fmtlib
 [submodule "platform/external/freetype"]
 	branch = master
 	path = external/freetype
@@ -66,6 +70,10 @@
 	branch = master
 	path = external/scudo
 	url = ../../platform/external/scudo
+[submodule "platform/frameworks/native"]
+	branch = master
+	path = frameworks/native
+	url = ../../platform/frameworks/native
 [submodule "platform/hardware/libhardware"]
 	branch = master
 	path = hardware/libhardware
@@ -104,6 +112,10 @@
 	shallow = true
 	path = prebuilts/rust
 	url = ../../platform/prebuilts/rust
+[submodule "platform/system/core"]
+	branch = master
+	path = system/core
+	url = ../../platform/system/core
 [submodule "platform/system/gatekeeper"]
 	branch = master
 	path = system/gatekeeper
@@ -116,6 +128,10 @@
 	branch = master
 	path = system/keymaster
 	url = ../../platform/system/keymaster
+[submodule "platform/system/libbase"]
+	branch = master
+	path = system/libbase
+	url = ../../platform/system/libbase
 [submodule "platform/system/teeui"]
 	branch = master
 	path = system/teeui

@@ -2,6 +2,7 @@
 /external/boringssl trusty
 /external/capstone trusty
 /external/dtc trusty
+/external/fmtlib trusty
 /external/freetype trusty
 /external/googletest trusty
 /external/libcppbor trusty
@@ -17,6 +18,7 @@
 /external/rust/crates/syn trusty
 /external/rust/crates/unicode-xid trusty
 /external/scudo trusty
+/frameworks/native trusty
 /hardware/libhardware trusty
 /prebuilts/build-tools trusty
 /prebuilts/clang-tools trusty
@@ -26,9 +28,11 @@
 /prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9 trusty
 /prebuilts/libprotobuf trusty
 /prebuilts/rust trusty
+/system/core trusty
 /system/gatekeeper trusty
 /system/iot/attestation trusty
 /system/keymaster trusty
+/system/libbase trusty
 /system/teeui trusty
 /tools/repohooks trusty
 /trusty/user/app/avb trusty
