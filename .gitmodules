@@ -51,6 +51,24 @@
 [submodule "platform/external/rust/crates/cfg-if"]
 	path = external/rust/crates/cfg-if
 	url = ../../platform/external/rust/crates/cfg-if
+[submodule "platform/external/rust/crates/ciborium"]
+	path = external/rust/crates/ciborium
+	url = ../../platform/external/rust/crates/ciborium
+[submodule "platform/external/rust/crates/ciborium-io"]
+	path = external/rust/crates/ciborium-io
+	url = ../../platform/external/rust/crates/ciborium-io
+[submodule "platform/external/rust/crates/ciborium-ll"]
+	path = external/rust/crates/ciborium-ll
+	url = ../../platform/external/rust/crates/ciborium-ll
+[submodule "platform/external/rust/crates/coset"]
+	path = external/rust/crates/coset
+	url = ../../platform/external/rust/crates/coset
+[submodule "platform/external/rust/crates/enumn"]
+	path = external/rust/crates/enumn
+	url = ../../platform/external/rust/crates/enumn
+[submodule "platform/external/rust/crates/half"]
+	path = external/rust/crates/half
+	url = ../../platform/external/rust/crates/half
 [submodule "platform/external/rust/crates/log"]
 	path = external/rust/crates/log
 	url = ../../platform/external/rust/crates/log
@@ -60,6 +78,12 @@
 [submodule "platform/external/rust/crates/quote"]
 	path = external/rust/crates/quote
 	url = ../../platform/external/rust/crates/quote
+[submodule "platform/external/rust/crates/serde"]
+	path = external/rust/crates/serde
+	url = ../../platform/external/rust/crates/serde
+[submodule "platform/external/rust/crates/serde_derive"]
+	path = external/rust/crates/serde_derive
+	url = ../../platform/external/rust/crates/serde_derive
 [submodule "platform/external/rust/crates/syn"]
 	path = external/rust/crates/syn
 	url = ../../platform/external/rust/crates/syn
@@ -128,6 +152,10 @@
 	branch = master
 	path = system/keymaster
 	url = ../../platform/system/keymaster
+[submodule "platform/system/keymint"]
+	branch = master
+	path = system/keymint
+	url = ../../platform/system/keymint
 [submodule "platform/system/libbase"]
 	branch = master
 	path = system/libbase

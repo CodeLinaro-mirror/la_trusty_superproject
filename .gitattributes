@@ -12,9 +12,17 @@
 /external/open-dice trusty
 /external/protobuf trusty
 /external/rust/crates/cfg-if trusty
+/external/rust/crates/ciborium trusty
+/external/rust/crates/ciborium-io trusty
+/external/rust/crates/ciborium-ll trusty
+/external/rust/crates/coset trusty
+/external/rust/crates/enumn trusty
+/external/rust/crates/half trusty
 /external/rust/crates/log trusty
 /external/rust/crates/proc-macro2 trusty
 /external/rust/crates/quote trusty
+/external/rust/crates/serde trusty
+/external/rust/crates/serde_derive trusty
 /external/rust/crates/syn trusty
 /external/rust/crates/unicode-xid trusty
 /external/scudo trusty
@@ -32,6 +40,7 @@
 /system/gatekeeper trusty
 /system/iot/attestation trusty
 /system/keymaster trusty
+/system/keymint trusty
 /system/libbase trusty
 /system/teeui trusty
 /tools/repohooks trusty
