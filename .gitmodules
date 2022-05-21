@@ -172,6 +172,10 @@
 	branch = master
 	path = trusty/user/app/avb
 	url = ../app/avb
+[submodule "trusty/app/cast-auth"]
+	branch = master
+	path = trusty/user/app/cast-auth
+	url = ../app/cast-auth
 [submodule "trusty/app/confirmationui"]
 	branch = master
 	path = trusty/user/app/confirmationui
