@@ -21,6 +21,7 @@
 /external/rust/crates/foreign-types trusty
 /external/rust/crates/foreign-types-shared trusty
 /external/rust/crates/half trusty
+/external/rust/crates/libc trusty
 /external/rust/crates/log trusty
 /external/rust/crates/once_cell trusty
 /external/rust/crates/rust-openssl trusty

@@ -78,6 +78,9 @@
 [submodule "platform/external/rust/crates/half"]
 	path = external/rust/crates/half
 	url = ../../platform/external/rust/crates/half
+[submodule "platform/external/rust/crates/libc"]
+	path = external/rust/crates/libc
+	url = ../../platform/external/rust/crates/libc
 [submodule "platform/external/rust/crates/log"]
 	path = external/rust/crates/log
 	url = ../../platform/external/rust/crates/log
