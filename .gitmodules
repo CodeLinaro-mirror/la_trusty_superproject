@@ -22,6 +22,7 @@
 	path = external/freetype
 	url = ../../platform/external/freetype
 [submodule "platform/external/googletest"]
+	branch = master
 	path = external/googletest
 	url = ../../platform/external/googletest
 [submodule "platform/external/libcppbor"]
