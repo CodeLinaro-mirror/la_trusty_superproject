@@ -37,9 +37,6 @@
 /prebuilts/build-tools trusty
 /prebuilts/clang-tools trusty
 /prebuilts/clang/host/linux-x86 trusty
-/prebuilts/gcc/linux-x86/aarch64/aarch64-linux-android-4.9 trusty
-/prebuilts/gcc/linux-x86/arm/arm-linux-androideabi-4.9 trusty
-/prebuilts/gcc/linux-x86/x86/x86_64-linux-android-4.9 trusty
 /prebuilts/libprotobuf trusty
 /prebuilts/rust trusty
 /system/core trusty
