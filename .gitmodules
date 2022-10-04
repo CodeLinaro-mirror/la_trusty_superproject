@@ -91,6 +91,12 @@
 [submodule "platform/external/rust/crates/openssl"]
 	path = external/rust/crates/rust-openssl
 	url = ../../platform/external/rust/crates/openssl
+[submodule "platform/external/rust/crates/proc-macro-error"]
+	path = external/rust/crates/proc-macro-error
+	url = ../../platform/external/rust/crates/proc-macro-error
+[submodule "platform/external/rust/crates/proc-macro-error-attr"]
+	path = external/rust/crates/proc-macro-error-attr
+	url = ../../platform/external/rust/crates/proc-macro-error-attr
 [submodule "platform/external/rust/crates/proc-macro2"]
 	path = external/rust/crates/proc-macro2
 	url = ../../platform/external/rust/crates/proc-macro2
