@@ -30,7 +30,7 @@
 	path = external/libcppbor
 	url = ../../platform/external/libcppbor
 [submodule "platform/external/libcxx"]
-	branch = master
+	branch = main-trusty
 	path = external/libcxx
 	url = ../../platform/external/libcxx
 [submodule "platform/external/libcxxabi"]
