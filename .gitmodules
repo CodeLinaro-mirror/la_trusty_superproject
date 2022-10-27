@@ -152,7 +152,7 @@
 	path = external/rust/crates/zeroize_derive
 	url = ../../platform/external/rust/crates/zeroize_derive
 [submodule "platform/external/scudo"]
-	branch = master
+	branch = main-trusty
 	path = external/scudo
 	url = ../../platform/external/scudo
 [submodule "platform/frameworks/native"]
