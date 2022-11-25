@@ -34,6 +34,7 @@
 /external/rust/crates/proc-macro-error trusty
 /external/rust/crates/proc-macro-error-attr trusty
 /external/rust/crates/proc-macro2 trusty
+/external/rust/crates/protobuf trusty
 /external/rust/crates/quote trusty
 /external/rust/crates/sec1 trusty
 /external/rust/crates/serde trusty
@@ -79,6 +80,7 @@
 /external/qemu-keycodemapdb trusty
 /external/arm-trusted-firmware trusty
 /external/trusty/bootloader trusty
+/trusty/host/common trusty
 /trusty/user/base trusty
 /external/lk trusty
 /trusty/hardware/nxp trusty

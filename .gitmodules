@@ -118,6 +118,9 @@
 [submodule "platform/external/rust/crates/proc-macro2"]
 	path = external/rust/crates/proc-macro2
 	url = ../../platform/external/rust/crates/proc-macro2
+[submodule "platform/external/rust/crates/protobuf"]
+	path = external/rust/crates/protobuf
+	url = ../../platform/external/rust/crates/protobuf
 [submodule "platform/external/rust/crates/quote"]
 	path = external/rust/crates/quote
 	url = ../../platform/external/rust/crates/quote
@@ -291,6 +294,10 @@
 	branch = master
 	path = external/trusty/bootloader
 	url = ../external/trusty
+[submodule "trusty/host/common"]
+	branch = master
+	path = trusty/host/common
+	url = ../host/common
 [submodule "trusty/lib"]
 	branch = master
 	path = trusty/user/base
