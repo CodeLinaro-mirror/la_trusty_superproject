@@ -49,6 +49,18 @@
 	branch = master
 	path = external/protobuf
 	url = ../../platform/external/protobuf
+[submodule "platform/external/python/jinja"]
+	branch = master
+	path = external/python/jinja
+	url = ../../platform/external/python/jinja
+[submodule "platform/external/python/markupsafe"]
+	branch = master
+	path = external/python/markupsafe
+	url = ../../platform/external/python/markupsafe
+[submodule "platform/external/python/six"]
+	branch = master
+	path = external/python/six
+	url = ../../platform/external/python/six
 [submodule "platform/external/rust/crates/bitflags"]
 	path = external/rust/crates/bitflags
 	url = ../../platform/external/rust/crates/bitflags
@@ -302,6 +314,10 @@
 	branch = master
 	path = trusty/host/common
 	url = ../host/common
+[submodule "trusty/interfaces"]
+	branch = master
+	path = trusty/interfaces
+	url = ../interfaces
 [submodule "trusty/lib"]
 	branch = master
 	path = trusty/user/base

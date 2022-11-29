@@ -11,6 +11,9 @@
 /external/nanopb-c trusty
 /external/open-dice trusty
 /external/protobuf trusty
+/external/python/jinja trusty
+/external/python/markupsafe trusty
+/external/python/six trusty
 /external/rust/crates/bitflags trusty
 /external/rust/crates/cfg-if trusty
 /external/rust/crates/ciborium trusty
@@ -82,6 +85,7 @@
 /external/arm-trusted-firmware trusty
 /external/trusty/bootloader trusty
 /trusty/host/common trusty
+/trusty/interfaces trusty
 /trusty/user/base trusty
 /external/lk trusty
 /trusty/hardware/nxp trusty
