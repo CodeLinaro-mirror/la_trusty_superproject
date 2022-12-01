@@ -1,4 +1,6 @@
 /external/linux trusty
+/build/bazel trusty
+/external/bazel-skylib trusty
 /external/boringssl trusty
 /external/capstone trusty
 /external/dtc trusty
@@ -53,6 +55,7 @@
 /frameworks/hardware/interfaces trusty
 /frameworks/native trusty
 /hardware/libhardware trusty
+/prebuilts/bazel/linux-x86_64 trusty
 /prebuilts/build-tools trusty
 /prebuilts/clang-tools trusty
 /prebuilts/clang/host/linux-x86 trusty

@@ -2,6 +2,16 @@
 	branch = android12-trusty-5.10
 	path = external/linux
 	url = ../../kernel/common
+[submodule "platform/build/bazel"]
+	branch = master
+	shallow = true
+	path = build/bazel
+	url = ../../platform/build/bazel
+[submodule "platform/external/bazel-skylib"]
+	branch = master
+	shallow = true
+	path = external/bazel-skylib
+	url = ../../platform/external/bazel-skylib
 [submodule "platform/external/boringssl"]
 	branch = master
 	path = external/boringssl
@@ -182,6 +192,11 @@
 	branch = master
 	path = hardware/libhardware
 	url = ../../platform/hardware/libhardware
+[submodule "platform/prebuilts/bazel/linux-x86_64"]
+	branch = master
+	shallow = true
+	path = prebuilts/bazel/linux-x86_64
+	url = ../../platform/prebuilts/bazel/linux-x86_64
 [submodule "platform/prebuilts/build-tools"]
 	branch = master
 	shallow = true
