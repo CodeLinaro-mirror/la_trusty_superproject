@@ -1,5 +1,6 @@
 /external/linux trusty
 /build/bazel trusty
+/development trusty
 /external/bazel-skylib trusty
 /external/boringssl trusty
 /external/capstone trusty

@@ -7,6 +7,10 @@
 	shallow = true
 	path = build/bazel
 	url = ../../platform/build/bazel
+[submodule "platform/development"]
+	branch = master
+	path = development
+	url = ../../platform/development
 [submodule "platform/external/bazel-skylib"]
 	branch = master
 	shallow = true
