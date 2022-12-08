@@ -61,6 +61,7 @@
 /prebuilts/clang-tools trusty
 /prebuilts/clang/host/linux-x86 trusty
 /prebuilts/libprotobuf trusty
+/prebuilts/misc trusty
 /prebuilts/rust trusty
 /system/core trusty
 /system/gatekeeper trusty

@@ -221,6 +221,11 @@
 	shallow = true
 	path = prebuilts/libprotobuf
 	url = ../../platform/prebuilts/libprotobuf/linux
+[submodule "platform/prebuilts/misc"]
+	branch = master
+	shallow = true
+	path = prebuilts/misc
+	url = ../../platform/prebuilts/misc
 [submodule "platform/prebuilts/rust"]
 	branch = master
 	shallow = true
