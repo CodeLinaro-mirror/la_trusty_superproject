@@ -17,7 +17,6 @@
 	path = external/bazel-skylib
 	url = ../../platform/external/bazel-skylib
 [submodule "platform/external/boringssl"]
-	branch = master
 	path = external/boringssl
 	url = ../../platform/external/boringssl
 [submodule "platform/external/capstone"]
