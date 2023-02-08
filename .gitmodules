@@ -17,9 +17,11 @@
 	path = external/bazel-skylib
 	url = ../../platform/external/bazel-skylib
 [submodule "platform/external/boringssl"]
+	branch = trusty-main
 	path = external/boringssl
 	url = ../../platform/external/boringssl
 [submodule "platform/external/capstone"]
+	branch = trusty-main
 	path = external/capstone
 	url = ../../platform/external/capstone
 [submodule "platform/external/dtc"]
@@ -75,111 +77,147 @@
 	path = external/python/six
 	url = ../../platform/external/python/six
 [submodule "platform/external/rust/crates/bitflags"]
+	branch = trusty-main
 	path = external/rust/crates/bitflags
 	url = ../../platform/external/rust/crates/bitflags
 [submodule "platform/external/rust/crates/cfg-if"]
+	branch = trusty-main
 	path = external/rust/crates/cfg-if
 	url = ../../platform/external/rust/crates/cfg-if
 [submodule "platform/external/rust/crates/ciborium"]
+	branch = trusty-main
 	path = external/rust/crates/ciborium
 	url = ../../platform/external/rust/crates/ciborium
 [submodule "platform/external/rust/crates/ciborium-io"]
+	branch = trusty-main
 	path = external/rust/crates/ciborium-io
 	url = ../../platform/external/rust/crates/ciborium-io
 [submodule "platform/external/rust/crates/ciborium-ll"]
+	branch = trusty-main
 	path = external/rust/crates/ciborium-ll
 	url = ../../platform/external/rust/crates/ciborium-ll
 [submodule "platform/external/rust/crates/const-oid"]
+	branch = trusty-main
 	path = external/rust/crates/const-oid
 	url = ../../platform/external/rust/crates/const-oid
 [submodule "platform/external/rust/crates/coset"]
+	branch = trusty-main
 	path = external/rust/crates/coset
 	url = ../../platform/external/rust/crates/coset
 [submodule "platform/external/rust/crates/der"]
+	branch = trusty-main
 	path = external/rust/crates/der
 	url = ../../platform/external/rust/crates/der
 [submodule "platform/external/rust/crates/der_derive"]
+	branch = trusty-main
 	path = external/rust/crates/der_derive
 	url = ../../platform/external/rust/crates/der_derive
 [submodule "platform/external/rust/crates/enumn"]
+	branch = trusty-main
 	path = external/rust/crates/enumn
 	url = ../../platform/external/rust/crates/enumn
 [submodule "platform/external/rust/crates/flagset"]
+	branch = trusty-main
 	path = external/rust/crates/flagset
 	url = ../../platform/external/rust/crates/flagset
 [submodule "platform/external/rust/crates/foreign-types"]
+	branch = trusty-main
 	path = external/rust/crates/foreign-types
 	url = ../../platform/external/rust/crates/foreign-types
 [submodule "platform/external/rust/crates/foreign-types-shared"]
+	branch = trusty-main
 	path = external/rust/crates/foreign-types-shared
 	url = ../../platform/external/rust/crates/foreign-types-shared
 [submodule "platform/external/rust/crates/half"]
+	branch = trusty-main
 	path = external/rust/crates/half
 	url = ../../platform/external/rust/crates/half
 [submodule "platform/external/rust/crates/libc"]
+	branch = trusty-main
 	path = external/rust/crates/libc
 	url = ../../platform/external/rust/crates/libc
 [submodule "platform/external/rust/crates/log"]
+	branch = trusty-main
 	path = external/rust/crates/log
 	url = ../../platform/external/rust/crates/log
 [submodule "platform/external/rust/crates/once_cell"]
+	branch = trusty-main
 	path = external/rust/crates/once_cell
 	url = ../../platform/external/rust/crates/once_cell
 [submodule "platform/external/rust/crates/openssl"]
+	branch = trusty-main
 	path = external/rust/crates/openssl
 	url = ../../platform/external/rust/crates/openssl
 [submodule "platform/external/rust/crates/openssl-macros"]
+	branch = trusty-main
 	path = external/rust/crates/openssl-macros
 	url = ../../platform/external/rust/crates/openssl-macros
 [submodule "platform/external/rust/crates/pkcs1"]
+	branch = trusty-main
 	path = external/rust/crates/pkcs1
 	url = ../../platform/external/rust/crates/pkcs1
 [submodule "platform/external/rust/crates/pkcs8"]
+	branch = trusty-main
 	path = external/rust/crates/pkcs8
 	url = ../../platform/external/rust/crates/pkcs8
 [submodule "platform/external/rust/crates/proc-macro-error"]
+	branch = trusty-main
 	path = external/rust/crates/proc-macro-error
 	url = ../../platform/external/rust/crates/proc-macro-error
 [submodule "platform/external/rust/crates/proc-macro-error-attr"]
+	branch = trusty-main
 	path = external/rust/crates/proc-macro-error-attr
 	url = ../../platform/external/rust/crates/proc-macro-error-attr
 [submodule "platform/external/rust/crates/proc-macro2"]
+	branch = trusty-main
 	path = external/rust/crates/proc-macro2
 	url = ../../platform/external/rust/crates/proc-macro2
 [submodule "platform/external/rust/crates/protobuf"]
+	branch = trusty-main
 	path = external/rust/crates/protobuf
 	url = ../../platform/external/rust/crates/protobuf
 [submodule "platform/external/rust/crates/quote"]
+	branch = trusty-main
 	path = external/rust/crates/quote
 	url = ../../platform/external/rust/crates/quote
 [submodule "platform/external/rust/crates/sec1"]
+	branch = trusty-main
 	path = external/rust/crates/sec1
 	url = ../../platform/external/rust/crates/sec1
 [submodule "platform/external/rust/crates/serde"]
+	branch = trusty-main
 	path = external/rust/crates/serde
 	url = ../../platform/external/rust/crates/serde
 [submodule "platform/external/rust/crates/serde_derive"]
+	branch = trusty-main
 	path = external/rust/crates/serde_derive
 	url = ../../platform/external/rust/crates/serde_derive
 [submodule "platform/external/rust/crates/spki"]
+	branch = trusty-main
 	path = external/rust/crates/spki
 	url = ../../platform/external/rust/crates/spki
 [submodule "platform/external/rust/crates/syn"]
+	branch = trusty-main
 	path = external/rust/crates/syn
 	url = ../../platform/external/rust/crates/syn
 [submodule "platform/external/rust/crates/synstructure"]
+	branch = trusty-main
 	path = external/rust/crates/synstructure
 	url = ../../platform/external/rust/crates/synstructure
 [submodule "platform/external/rust/crates/unicode-xid"]
+	branch = trusty-main
 	path = external/rust/crates/unicode-xid
 	url = ../../platform/external/rust/crates/unicode-xid
 [submodule "platform/external/rust/crates/x509-cert"]
+	branch = trusty-main
 	path = external/rust/crates/x509-cert
 	url = ../../platform/external/rust/crates/x509-cert
 [submodule "platform/external/rust/crates/zeroize"]
+	branch = trusty-main
 	path = external/rust/crates/zeroize
 	url = ../../platform/external/rust/crates/zeroize
 [submodule "platform/external/rust/crates/zeroize_derive"]
+	branch = trusty-main
 	path = external/rust/crates/zeroize_derive
 	url = ../../platform/external/rust/crates/zeroize_derive
 [submodule "platform/external/scudo"]
@@ -326,6 +364,7 @@
 	path = external/qemu
 	url = ../external/qemu
 [submodule "trusty/external/qemu-keycodemapdb"]
+	branch = trusty-main
 	path = external/qemu-keycodemapdb
 	url = ../external/qemu-keycodemapdb
 [submodule "trusty/external/trusted-firmware-a"]
