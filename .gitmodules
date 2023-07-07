@@ -3,21 +3,21 @@
 	path = external/linux
 	url = ../../kernel/common
 [submodule "platform/build/bazel"]
-	branch = master
+	branch = main
 	shallow = true
 	path = build/bazel
 	url = ../../platform/build/bazel
 [submodule "platform/development"]
-	branch = master
+	branch = main
 	path = development
 	url = ../../platform/development
 [submodule "platform/external/bazel-skylib"]
-	branch = master
+	branch = main
 	shallow = true
 	path = external/bazel-skylib
 	url = ../../platform/external/bazel-skylib
 [submodule "platform/external/boringssl"]
-	branch = master
+	branch = main
 	path = external/boringssl
 	url = ../../platform/external/boringssl
 [submodule "platform/external/capstone"]
@@ -25,23 +25,23 @@
 	path = external/capstone
 	url = ../../platform/external/capstone
 [submodule "platform/external/dtc"]
-	branch = master
+	branch = main
 	path = external/dtc
 	url = ../../platform/external/dtc
 [submodule "platform/external/fmtlib"]
-	branch = master
+	branch = main
 	path = external/fmtlib
 	url = ../../platform/external/fmtlib
 [submodule "platform/external/freetype"]
-	branch = master
+	branch = main
 	path = external/freetype
 	url = ../../platform/external/freetype
 [submodule "platform/external/googletest"]
-	branch = master
+	branch = main
 	path = external/googletest
 	url = ../../platform/external/googletest
 [submodule "platform/external/libcppbor"]
-	branch = master
+	branch = main
 	path = external/libcppbor
 	url = ../../platform/external/libcppbor
 [submodule "platform/external/libcxx"]
@@ -49,31 +49,31 @@
 	path = external/libcxx
 	url = ../../platform/external/libcxx
 [submodule "platform/external/libcxxabi"]
-	branch = master
+	branch = main
 	path = external/libcxxabi
 	url = ../../platform/external/libcxxabi
 [submodule "platform/external/nanopb-c"]
-	branch = master
+	branch = main
 	path = external/nanopb-c
 	url = ../../platform/external/nanopb-c
 [submodule "platform/external/open-dice"]
-	branch = master
+	branch = main
 	path = external/open-dice
 	url = ../../platform/external/open-dice
 [submodule "platform/external/protobuf"]
-	branch = master
+	branch = main
 	path = external/protobuf
 	url = ../../platform/external/protobuf
 [submodule "platform/external/python/jinja"]
-	branch = master
+	branch = main
 	path = external/python/jinja
 	url = ../../platform/external/python/jinja
 [submodule "platform/external/python/markupsafe"]
-	branch = master
+	branch = main
 	path = external/python/markupsafe
 	url = ../../platform/external/python/markupsafe
 [submodule "platform/external/python/six"]
-	branch = master
+	branch = main
 	path = external/python/six
 	url = ../../platform/external/python/six
 [submodule "platform/external/rust/crates/bitflags"]
@@ -225,34 +225,34 @@
 	path = external/scudo
 	url = ../../platform/external/scudo
 [submodule "platform/frameworks/hardware/interfaces"]
-	branch = master
+	branch = main
 	path = frameworks/hardware/interfaces
 	url = ../../platform/frameworks/hardware/interfaces
 [submodule "platform/frameworks/native"]
-	branch = master
+	branch = main
 	path = frameworks/native
 	url = ../../platform/frameworks/native
 [submodule "platform/hardware/libhardware"]
-	branch = master
+	branch = main
 	path = hardware/libhardware
 	url = ../../platform/hardware/libhardware
 [submodule "platform/prebuilts/bazel/linux-x86_64"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/bazel/linux-x86_64
 	url = ../../platform/prebuilts/bazel/linux-x86_64
 [submodule "platform/prebuilts/build-tools"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/build-tools
 	url = ../../platform/prebuilts/build-tools
 [submodule "platform/prebuilts/clang-tools"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/clang-tools
 	url = ../../platform/prebuilts/clang-tools
 [submodule "platform/prebuilts/clang/host/linux-x86"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/clang/host/linux-x86
 	url = ../../platform/prebuilts/clang/host/linux-x86
@@ -262,105 +262,105 @@
 	path = prebuilts/libprotobuf
 	url = ../../platform/prebuilts/libprotobuf/linux
 [submodule "platform/prebuilts/misc"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/misc
 	url = ../../platform/prebuilts/misc
 [submodule "platform/prebuilts/rust"]
-	branch = master
+	branch = main
 	shallow = true
 	path = prebuilts/rust
 	url = ../../platform/prebuilts/rust
 [submodule "platform/system/core"]
-	branch = master
+	branch = main
 	path = system/core
 	url = ../../platform/system/core
 [submodule "platform/system/gatekeeper"]
-	branch = master
+	branch = main
 	path = system/gatekeeper
 	url = ../../platform/system/gatekeeper
 [submodule "platform/system/iot/attestation"]
-	branch = master
+	branch = main
 	path = system/iot/attestation
 	url = ../../platform/system/iot/attestation
 [submodule "platform/system/keymaster"]
-	branch = master
+	branch = main
 	path = system/keymaster
 	url = ../../platform/system/keymaster
 [submodule "platform/system/keymint"]
-	branch = master
+	branch = main
 	path = system/keymint
 	url = ../../platform/system/keymint
 [submodule "platform/system/libbase"]
-	branch = master
+	branch = main
 	path = system/libbase
 	url = ../../platform/system/libbase
 [submodule "platform/system/teeui"]
-	branch = master
+	branch = main
 	path = system/teeui
 	url = ../../platform/system/teeui
 [submodule "platform/tools/repohooks"]
-	branch = master
+	branch = main
 	path = tools/repohooks
 	url = ../../platform/tools/repohooks
 [submodule "trusty/app/avb"]
-	branch = master
+	branch = main
 	path = trusty/user/app/avb
 	url = ../app/avb
 [submodule "trusty/app/cast-auth"]
-	branch = master
+	branch = main
 	path = trusty/user/app/cast-auth
 	url = ../app/cast-auth
 [submodule "trusty/app/confirmationui"]
-	branch = master
+	branch = main
 	path = trusty/user/app/confirmationui
 	url = ../app/confirmationui
 [submodule "trusty/app/gatekeeper"]
-	branch = master
+	branch = main
 	path = trusty/user/app/gatekeeper
 	url = ../app/gatekeeper
 [submodule "trusty/app/keymaster"]
-	branch = master
+	branch = main
 	path = trusty/user/app/keymaster
 	url = ../app/keymaster
 [submodule "trusty/app/keymint"]
-	branch = master
+	branch = main
 	path = trusty/user/app/keymint
 	url = ../app/keymint
 [submodule "trusty/app/sample"]
-	branch = master
+	branch = main
 	path = trusty/user/app/sample
 	url = ../app/sample
 [submodule "trusty/app/storage"]
-	branch = master
+	branch = main
 	path = trusty/user/app/storage
 	url = ../app/storage
 [submodule "trusty/device/arm/generic-arm64"]
-	branch = master
+	branch = main
 	path = trusty/device/arm/generic-arm64
 	url = ../device/arm/generic-arm64
 [submodule "trusty/device/arm/vexpress-a15"]
-	branch = master
+	branch = main
 	path = trusty/device/arm/vexpress-a15
 	url = ../device/arm/vexpress-a15
 [submodule "trusty/device/nxp/imx7d"]
-	branch = master
+	branch = main
 	path = trusty/device/nxp/imx7d
 	url = ../device/nxp/imx7d
 [submodule "trusty/device/x86/generic-x86_64"]
-	branch = master
+	branch = main
 	path = trusty/device/x86/generic-x86_64
 	url = ../device/x86/generic-x86_64
 [submodule "trusty/external/headers"]
-	branch = master
+	branch = main
 	path = external/headers
 	url = ../external/headers
 [submodule "trusty/external/musl"]
-	branch = master
+	branch = main
 	path = external/trusty/musl
 	url = ../external/musl
 [submodule "trusty/external/qemu"]
-	branch = master
+	branch = main
 	path = external/qemu
 	url = ../external/qemu
 [submodule "trusty/external/qemu-keycodemapdb"]
@@ -368,43 +368,43 @@
 	path = external/qemu-keycodemapdb
 	url = ../external/qemu-keycodemapdb
 [submodule "trusty/external/trusted-firmware-a"]
-	branch = master
+	branch = main
 	path = external/arm-trusted-firmware
 	url = ../external/trusted-firmware-a
 [submodule "trusty/external/trusty"]
-	branch = master
+	branch = main
 	path = external/trusty/bootloader
 	url = ../external/trusty
 [submodule "trusty/host/common"]
-	branch = master
+	branch = main
 	path = trusty/host/common
 	url = ../host/common
 [submodule "trusty/interfaces"]
-	branch = master
+	branch = main
 	path = trusty/interfaces
 	url = ../interfaces
 [submodule "trusty/lib"]
-	branch = master
+	branch = main
 	path = trusty/user/base
 	url = ../lib
 [submodule "trusty/lk/common"]
-	branch = master
+	branch = main
 	path = external/lk
 	url = ../lk/common
 [submodule "trusty/lk/nxp"]
-	branch = master
+	branch = main
 	path = trusty/hardware/nxp
 	url = ../lk/nxp
 [submodule "trusty/lk/trusty"]
-	branch = master
+	branch = main
 	path = trusty/kernel
 	url = ../lk/trusty
 [submodule "trusty/prebuilts/aosp"]
-	branch = master
+	branch = main
 	shallow = true
 	path = trusty/prebuilts/aosp
 	url = ../prebuilts/aosp
 [submodule "trusty/vendor/google/aosp"]
-	branch = master
+	branch = main
 	path = trusty/vendor/google/aosp
 	url = ../vendor/google/aosp
