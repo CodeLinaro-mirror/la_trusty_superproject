@@ -56,6 +56,7 @@
 /external/scudo trusty
 /frameworks/hardware/interfaces trusty
 /frameworks/native trusty
+/hardware/interfaces trusty
 /hardware/libhardware trusty
 /prebuilts/bazel/linux-x86_64 trusty
 /prebuilts/build-tools trusty

@@ -232,6 +232,10 @@
 	branch = main
 	path = frameworks/native
 	url = ../../platform/frameworks/native
+[submodule "platform/hardware/interfaces"]
+	branch = main
+	path = hardware/interfaces
+	url = ../../platform/hardware/interfaces
 [submodule "platform/hardware/libhardware"]
 	branch = main
 	path = hardware/libhardware
