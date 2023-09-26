@@ -54,6 +54,7 @@
 /external/rust/crates/zeroize trusty
 /external/rust/crates/zeroize_derive trusty
 /external/scudo trusty
+/frameworks/base trusty
 /frameworks/hardware/interfaces trusty
 /frameworks/native trusty
 /hardware/interfaces trusty

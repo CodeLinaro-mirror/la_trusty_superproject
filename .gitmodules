@@ -224,6 +224,10 @@
 	branch = main-trusty
 	path = external/scudo
 	url = ../../platform/external/scudo
+[submodule "platform/frameworks/base"]
+	branch = main
+	path = frameworks/base
+	url = ../../platform/frameworks/base
 [submodule "platform/frameworks/hardware/interfaces"]
 	branch = main
 	path = frameworks/hardware/interfaces
