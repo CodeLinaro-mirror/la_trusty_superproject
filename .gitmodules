@@ -37,7 +37,6 @@
 	path = external/freetype
 	url = ../../platform/external/freetype
 [submodule "platform/external/googletest"]
-	branch = main
 	path = external/googletest
 	url = ../../platform/external/googletest
 [submodule "platform/external/libcppbor"]
