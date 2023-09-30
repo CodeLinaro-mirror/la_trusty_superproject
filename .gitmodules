@@ -175,6 +175,10 @@
 	branch = trusty-main
 	path = external/rust/crates/protobuf
 	url = ../../platform/external/rust/crates/protobuf
+[submodule "platform/external/rust/crates/protobuf-support"]
+	branch = main
+	path = external/rust/crates/protobuf-support
+	url = ../../platform/external/rust/crates/protobuf-support
 [submodule "platform/external/rust/crates/quote"]
 	branch = trusty-main
 	path = external/rust/crates/quote
@@ -203,6 +207,18 @@
 	branch = trusty-main
 	path = external/rust/crates/synstructure
 	url = ../../platform/external/rust/crates/synstructure
+[submodule "platform/external/rust/crates/thiserror"]
+	branch = main
+	path = external/rust/crates/thiserror
+	url = ../../platform/external/rust/crates/thiserror
+[submodule "platform/external/rust/crates/thiserror-impl"]
+	branch = main
+	path = external/rust/crates/thiserror-impl
+	url = ../../platform/external/rust/crates/thiserror-impl
+[submodule "platform/external/rust/crates/unicode-ident"]
+	branch = main
+	path = external/rust/crates/unicode-ident
+	url = ../../platform/external/rust/crates/unicode-ident
 [submodule "platform/external/rust/crates/unicode-xid"]
 	branch = trusty-main
 	path = external/rust/crates/unicode-xid
