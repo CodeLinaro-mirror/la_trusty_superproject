@@ -295,6 +295,10 @@
 	shallow = true
 	path = prebuilts/rust
 	url = ../../platform/prebuilts/rust
+[submodule "platform/system/authgraph"]
+	branch = main
+	path = system/authgraph
+	url = ../../platform/system/authgraph
 [submodule "platform/system/core"]
 	branch = main
 	path = system/core

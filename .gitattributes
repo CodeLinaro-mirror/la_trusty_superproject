@@ -70,6 +70,7 @@
 /prebuilts/libprotobuf trusty
 /prebuilts/misc trusty
 /prebuilts/rust trusty
+/system/authgraph trusty
 /system/core trusty
 /system/gatekeeper trusty
 /system/iot/attestation trusty
