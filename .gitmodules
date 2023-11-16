@@ -76,6 +76,10 @@
 	branch = main
 	path = external/python/six
 	url = ../../platform/external/python/six
+[submodule "platform/external/rust/crates/async-trait"]
+	branch = main
+	path = external/rust/crates/async-trait
+	url = ../../platform/external/rust/crates/async-trait
 [submodule "platform/external/rust/crates/bitflags"]
 	branch = trusty-main
 	path = external/rust/crates/bitflags
@@ -112,6 +116,10 @@
 	branch = trusty-main
 	path = external/rust/crates/der_derive
 	url = ../../platform/external/rust/crates/der_derive
+[submodule "platform/external/rust/crates/downcast-rs"]
+	branch = main
+	path = external/rust/crates/downcast-rs
+	url = ../../platform/external/rust/crates/downcast-rs
 [submodule "platform/external/rust/crates/enumn"]
 	branch = trusty-main
 	path = external/rust/crates/enumn
@@ -132,6 +140,10 @@
 	branch = trusty-main
 	path = external/rust/crates/half
 	url = ../../platform/external/rust/crates/half
+[submodule "platform/external/rust/crates/lazy_static"]
+	branch = main
+	path = external/rust/crates/lazy_static
+	url = ../../platform/external/rust/crates/lazy_static
 [submodule "platform/external/rust/crates/libc"]
 	branch = trusty-main
 	path = external/rust/crates/libc
@@ -327,6 +339,10 @@
 	branch = main
 	path = system/teeui
 	url = ../../platform/system/teeui
+[submodule "platform/system/tools/aidl"]
+	branch = main
+	path = system/tools/aidl
+	url = ../../platform/system/tools/aidl
 [submodule "platform/tools/repohooks"]
 	branch = main
 	path = tools/repohooks
