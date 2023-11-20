@@ -80,6 +80,7 @@
 /system/keymaster trusty
 /system/keymint trusty
 /system/libbase trusty
+/system/secretkeeper trusty
 /system/teeui trusty
 /system/tools/aidl trusty
 /tools/repohooks trusty
@@ -90,6 +91,7 @@
 /trusty/user/app/keymaster trusty
 /trusty/user/app/keymint trusty
 /trusty/user/app/sample trusty
+/trusty/user/app/secretkeeper trusty
 /trusty/user/app/storage trusty
 /trusty/device/arm/generic-arm64 trusty
 /trusty/device/arm/vexpress-a15 trusty

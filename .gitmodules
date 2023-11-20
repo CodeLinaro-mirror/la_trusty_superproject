@@ -335,6 +335,10 @@
 	branch = main
 	path = system/libbase
 	url = ../../platform/system/libbase
+[submodule "platform/system/secretkeeper"]
+	branch = main
+	path = system/secretkeeper
+	url = ../../platform/system/secretkeeper
 [submodule "platform/system/teeui"]
 	branch = main
 	path = system/teeui
@@ -375,6 +379,10 @@
 	branch = main
 	path = trusty/user/app/sample
 	url = ../app/sample
+[submodule "trusty/app/secretkeeper"]
+	branch = main
+	path = trusty/user/app/secretkeeper
+	url = ../app/secretkeeper
 [submodule "trusty/app/storage"]
 	branch = main
 	path = trusty/user/app/storage
