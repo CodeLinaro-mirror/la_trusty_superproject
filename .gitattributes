@@ -57,6 +57,7 @@
 /external/rust/crates/thiserror-impl trusty
 /external/rust/crates/unicode-ident trusty
 /external/rust/crates/unicode-xid trusty
+/external/rust/crates/vm-memory trusty
 /external/rust/crates/x509-cert trusty
 /external/rust/crates/zeroize trusty
 /external/rust/crates/zeroize_derive trusty

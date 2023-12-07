@@ -236,6 +236,10 @@
 	branch = trusty-main
 	path = external/rust/crates/unicode-xid
 	url = ../../platform/external/rust/crates/unicode-xid
+[submodule "platform/external/rust/crates/vm-memory"]
+	branch = main
+	path = external/rust/crates/vm-memory
+	url = ../../platform/external/rust/crates/vm-memory
 [submodule "platform/external/rust/crates/x509-cert"]
 	branch = trusty-main
 	path = external/rust/crates/x509-cert
