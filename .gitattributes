@@ -17,6 +17,7 @@
 /external/python/jinja trusty
 /external/python/markupsafe trusty
 /external/python/six trusty
+/external/rust/crates/arrayvec trusty
 /external/rust/crates/async-trait trusty
 /external/rust/crates/bitflags trusty
 /external/rust/crates/cfg-if trusty
