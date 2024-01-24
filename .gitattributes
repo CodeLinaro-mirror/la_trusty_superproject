@@ -20,6 +20,7 @@
 /external/rust/crates/arrayvec trusty
 /external/rust/crates/async-trait trusty
 /external/rust/crates/bitflags trusty
+/external/rust/crates/byteorder trusty
 /external/rust/crates/cfg-if trusty
 /external/rust/crates/ciborium trusty
 /external/rust/crates/ciborium-io trusty
@@ -58,8 +59,11 @@
 /external/rust/crates/thiserror-impl trusty
 /external/rust/crates/unicode-ident trusty
 /external/rust/crates/unicode-xid trusty
+/external/rust/crates/virtio-drivers trusty
 /external/rust/crates/vm-memory trusty
 /external/rust/crates/x509-cert trusty
+/external/rust/crates/zerocopy trusty
+/external/rust/crates/zerocopy-derive trusty
 /external/rust/crates/zeroize trusty
 /external/rust/crates/zeroize_derive trusty
 /external/scudo trusty
