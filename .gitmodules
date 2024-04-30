@@ -168,6 +168,14 @@
 	branch = main
 	path = external/rust/crates/log
 	url = ../../platform/external/rust/crates/log
+[submodule "platform/external/rust/crates/num-derive"]
+	branch = main
+	path = external/rust/crates/num-derive
+	url = ../../platform/external/rust/crates/num-derive
+[submodule "platform/external/rust/crates/num-traits"]
+	branch = main
+	path = external/rust/crates/num-traits
+	url = ../../platform/external/rust/crates/num-traits
 [submodule "platform/external/rust/crates/once_cell"]
 	branch = main
 	path = external/rust/crates/once_cell
