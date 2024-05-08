@@ -56,6 +56,7 @@
 /external/rust/crates/sec1 trusty
 /external/rust/crates/serde trusty
 /external/rust/crates/serde_derive trusty
+/external/rust/crates/spin trusty
 /external/rust/crates/spki trusty
 /external/rust/crates/static_assertions trusty
 /external/rust/crates/syn trusty

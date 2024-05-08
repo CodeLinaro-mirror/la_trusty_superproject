@@ -232,6 +232,10 @@
 	branch = main
 	path = external/rust/crates/serde_derive
 	url = ../../platform/external/rust/crates/serde_derive
+[submodule "platform/external/rust/crates/spin"]
+	branch = main
+	path = external/rust/crates/spin
+	url = ../../platform/external/rust/crates/spin
 [submodule "platform/external/rust/crates/spki"]
 	branch = main
 	path = external/rust/crates/spki
