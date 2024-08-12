@@ -3,7 +3,6 @@
 /development trusty
 /external/bazel-skylib trusty
 /external/boringssl trusty
-/external/capstone trusty
 /external/dtc trusty
 /external/fmtlib trusty
 /external/freetype trusty
@@ -78,6 +77,7 @@
 /frameworks/native trusty
 /hardware/interfaces trusty
 /hardware/libhardware trusty
+/prebuilts/android-emulator trusty
 /prebuilts/bazel/linux-x86_64 trusty
 /prebuilts/build-tools trusty
 /prebuilts/clang-tools trusty
@@ -111,8 +111,6 @@
 /trusty/device/x86/generic-x86_64 trusty
 /external/headers trusty
 /external/trusty/musl trusty
-/external/qemu trusty
-/external/qemu-keycodemapdb trusty
 /external/arm-trusted-firmware trusty
 /external/trusty/bootloader trusty
 /trusty/host/common trusty

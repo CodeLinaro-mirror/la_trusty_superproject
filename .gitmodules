@@ -20,10 +20,6 @@
 	branch = main
 	path = external/boringssl
 	url = ../../platform/external/boringssl
-[submodule "platform/external/capstone"]
-	branch = trusty-main
-	path = external/capstone
-	url = ../../platform/external/capstone
 [submodule "platform/external/dtc"]
 	branch = main
 	path = external/dtc
@@ -320,6 +316,11 @@
 	branch = main
 	path = hardware/libhardware
 	url = ../../platform/hardware/libhardware
+[submodule "platform/prebuilts/android-emulator"]
+	branch = main
+	shallow = true
+	path = prebuilts/android-emulator
+	url = ../../platform/prebuilts/android-emulator
 [submodule "platform/prebuilts/bazel/linux-x86_64"]
 	branch = main
 	shallow = true
@@ -457,14 +458,6 @@
 	branch = main
 	path = external/trusty/musl
 	url = ../external/musl
-[submodule "trusty/external/qemu"]
-	branch = main
-	path = external/qemu
-	url = ../external/qemu
-[submodule "trusty/external/qemu-keycodemapdb"]
-	branch = trusty-main
-	path = external/qemu-keycodemapdb
-	url = ../external/qemu-keycodemapdb
 [submodule "trusty/external/trusted-firmware-a"]
 	branch = main
 	path = external/arm-trusted-firmware
