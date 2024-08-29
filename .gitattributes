@@ -107,6 +107,7 @@
 /trusty/user/app/storage trusty
 /trusty/device/arm/generic-arm64 trusty
 /trusty/device/arm/vexpress-a15 trusty
+/trusty/device/desktop trusty
 /trusty/device/nxp/imx7d trusty
 /trusty/device/x86/generic-x86_64 trusty
 /external/headers trusty
@@ -120,4 +121,5 @@
 /trusty/hardware/nxp trusty
 /trusty/kernel trusty
 /trusty/prebuilts/aosp trusty
+/trusty/user/desktop trusty
 /trusty/vendor/google/aosp trusty
