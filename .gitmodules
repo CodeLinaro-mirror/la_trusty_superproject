@@ -2,6 +2,18 @@
 	branch = android12-trusty-5.10
 	path = external/linux
 	url = ../../kernel/common
+[submodule "kernel/common-modules/trusty"]
+	branch = main
+	path = linux/common-modules/trusty
+	url = ../../kernel/common-modules/trusty
+[submodule "kernel/common-modules/virtual-device"]
+	branch = android-mainline
+	path = linux/common-modules/virtual-device
+	url = ../../kernel/common-modules/virtual-device
+[submodule "kernel/prebuilts/build-tools"]
+	branch = main
+	path = linux/prebuilts/build-tools
+	url = ../../kernel/prebuilts/build-tools
 [submodule "platform/build/bazel"]
 	branch = main
 	shallow = true

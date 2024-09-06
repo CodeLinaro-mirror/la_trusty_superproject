@@ -1,4 +1,7 @@
 /external/linux trusty
+/linux/common-modules/trusty trusty
+/linux/common-modules/virtual-device trusty
+/linux/prebuilts/build-tools trusty
 /build/bazel trusty
 /development trusty
 /external/bazel-skylib trusty
