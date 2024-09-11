@@ -1,5 +1,5 @@
 [submodule "kernel/common"]
-	branch = android12-trusty-5.10
+	branch = android15-6.6-partner_predev
 	path = external/linux
 	url = ../../kernel/common
 [submodule "kernel/common-modules/trusty"]
@@ -7,11 +7,11 @@
 	path = linux/common-modules/trusty
 	url = ../../kernel/common-modules/trusty
 [submodule "kernel/common-modules/virtual-device"]
-	branch = android-mainline
+	branch = android15-6.6
 	path = linux/common-modules/virtual-device
 	url = ../../kernel/common-modules/virtual-device
 [submodule "kernel/prebuilts/build-tools"]
-	branch = main
+	branch = main-kernel-build-2024
 	path = linux/prebuilts/build-tools
 	url = ../../kernel/prebuilts/build-tools
 [submodule "platform/build/bazel"]
