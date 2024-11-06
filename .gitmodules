@@ -84,6 +84,10 @@
 	branch = main
 	path = external/python/six
 	url = ../../platform/external/python/six
+[submodule "platform/external/rust/android-crates-io"]
+	branch = main
+	path = external/rust/android-crates-io
+	url = ../../platform/external/rust/android-crates-io
 [submodule "platform/external/rust/crates/acpi"]
 	branch = main
 	path = external/rust/crates/acpi
