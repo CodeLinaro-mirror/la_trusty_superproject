@@ -332,6 +332,10 @@
 	branch = main
 	path = hardware/libhardware
 	url = ../../platform/hardware/libhardware
+[submodule "platform/packages/modules/Virtualization"]
+	branch = main
+	path = packages/modules/Virtualization
+	url = ../../platform/packages/modules/Virtualization
 [submodule "platform/prebuilts/android-emulator"]
 	branch = main
 	shallow = true

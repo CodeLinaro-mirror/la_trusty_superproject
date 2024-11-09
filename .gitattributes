@@ -81,6 +81,7 @@
 /frameworks/native trusty
 /hardware/interfaces trusty
 /hardware/libhardware trusty
+/packages/modules/Virtualization trusty
 /prebuilts/android-emulator trusty
 /prebuilts/bazel/linux-x86_64 trusty
 /prebuilts/build-tools trusty
