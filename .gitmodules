@@ -216,10 +216,6 @@
 	branch = main
 	path = external/rust/crates/proc-macro-error-attr
 	url = ../../platform/external/rust/crates/proc-macro-error-attr
-[submodule "platform/external/rust/crates/proc-macro2"]
-	branch = main
-	path = external/rust/crates/proc-macro2
-	url = ../../platform/external/rust/crates/proc-macro2
 [submodule "platform/external/rust/crates/protobuf"]
 	branch = main
 	path = external/rust/crates/protobuf
@@ -256,22 +252,10 @@
 	branch = main
 	path = external/rust/crates/static_assertions
 	url = ../../platform/external/rust/crates/static_assertions
-[submodule "platform/external/rust/crates/syn"]
-	branch = main
-	path = external/rust/crates/syn
-	url = ../../platform/external/rust/crates/syn
 [submodule "platform/external/rust/crates/synstructure"]
 	branch = main
 	path = external/rust/crates/synstructure
 	url = ../../platform/external/rust/crates/synstructure
-[submodule "platform/external/rust/crates/thiserror"]
-	branch = main
-	path = external/rust/crates/thiserror
-	url = ../../platform/external/rust/crates/thiserror
-[submodule "platform/external/rust/crates/thiserror-impl"]
-	branch = main
-	path = external/rust/crates/thiserror-impl
-	url = ../../platform/external/rust/crates/thiserror-impl
 [submodule "platform/external/rust/crates/unicode-ident"]
 	branch = main
 	path = external/rust/crates/unicode-ident

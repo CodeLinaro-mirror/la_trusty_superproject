@@ -52,7 +52,6 @@
 /external/rust/crates/pkcs8 trusty
 /external/rust/crates/proc-macro-error trusty
 /external/rust/crates/proc-macro-error-attr trusty
-/external/rust/crates/proc-macro2 trusty
 /external/rust/crates/protobuf trusty
 /external/rust/crates/protobuf-support trusty
 /external/rust/crates/quote trusty
@@ -62,10 +61,7 @@
 /external/rust/crates/spin trusty
 /external/rust/crates/spki trusty
 /external/rust/crates/static_assertions trusty
-/external/rust/crates/syn trusty
 /external/rust/crates/synstructure trusty
-/external/rust/crates/thiserror trusty
-/external/rust/crates/thiserror-impl trusty
 /external/rust/crates/unicode-ident trusty
 /external/rust/crates/unicode-xid trusty
 /external/rust/crates/virtio-drivers trusty
