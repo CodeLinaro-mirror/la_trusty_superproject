@@ -53,6 +53,10 @@
 	branch = main
 	path = external/googletest
 	url = ../../platform/external/googletest
+[submodule "platform/external/hafnium"]
+	branch = main
+	path = external/hafnium
+	url = ../../platform/external/hafnium
 [submodule "platform/external/libcppbor"]
 	branch = main
 	path = external/libcppbor

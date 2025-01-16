@@ -11,6 +11,7 @@
 /external/fmtlib trusty
 /external/freetype trusty
 /external/googletest trusty
+/external/hafnium trusty
 /external/libcppbor trusty
 /external/libcxx trusty
 /external/libcxxabi trusty
