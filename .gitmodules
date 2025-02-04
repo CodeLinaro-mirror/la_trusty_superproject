@@ -260,6 +260,10 @@
 	branch = main
 	path = trusty/device/arm/vexpress-a15
 	url = ../device/arm/vexpress-a15
+[submodule "trusty/device/common"]
+	branch = main
+	path = trusty/device/common
+	url = ../device/common
 [submodule "trusty/device/desktop"]
 	branch = main
 	path = trusty/device/desktop
