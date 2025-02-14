@@ -10,11 +10,7 @@
 	branch = android16-6.12
 	path = linux/common-modules/virtual-device
 	url = ../../kernel/common-modules/virtual-device
-[submodule "kernel/prebuilts/build-tools/linux/prebuilts/build-tools"]
-	branch = main
-	path = linux/prebuilts/build-tools
-	url = ../../kernel/prebuilts/build-tools
-[submodule "kernel/prebuilts/build-tools/prebuilts/kernel-build-tools"]
+[submodule "kernel/prebuilts/build-tools"]
 	branch = main
 	shallow = true
 	path = prebuilts/kernel-build-tools

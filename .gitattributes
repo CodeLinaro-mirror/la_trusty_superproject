@@ -1,7 +1,6 @@
 /external/linux trusty
 /linux/common-modules/trusty trusty
 /linux/common-modules/virtual-device trusty
-/linux/prebuilts/build-tools trusty
 /prebuilts/kernel-build-tools trusty
 /build/bazel trusty
 /development trusty
