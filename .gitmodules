@@ -200,6 +200,10 @@
 	branch = main
 	path = system/secretkeeper
 	url = ../../platform/system/secretkeeper
+[submodule "platform/system/see/authmgr"]
+	branch = main
+	path = system/see/authmgr
+	url = ../../platform/system/see/authmgr
 [submodule "platform/system/teeui"]
 	branch = main
 	path = system/teeui
@@ -212,6 +216,10 @@
 	branch = main
 	path = tools/repohooks
 	url = ../../platform/tools/repohooks
+[submodule "trusty/app/authmgr"]
+	branch = main
+	path = trusty/user/app/authmgr
+	url = ../app/authmgr
 [submodule "trusty/app/avb"]
 	branch = main
 	path = trusty/user/app/avb
